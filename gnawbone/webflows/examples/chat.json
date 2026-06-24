@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "title": "Gnawbone Chat",
+    "type": "chat",
+    "version": "3.0.0",
+    "description": "Simple chat webflow"
+  },
+  "layout": {
+    "template": "two_column",
+    "areas": {
+      "sidebar": {
+        "components": [
+          {"type": "model_selector", "id": "model_sel", "config": {}}
+        ]
+      },
+      "main": {
+        "components": [
+          {"type": "chat_display", "id": "chat", "config": {}},
+          {"type": "chat_input", "id": "input", "config": {}}
+        ]
+      }
+    }
+  },
+  "backend": {
+    "foundation_nodes": [],
+    "api": {}
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "demo_2_logic",
+  "description": "Conditional logic: check if value is high or low",
+  "flowchain": [
+    {
+      "node": "builtin.echo",
+      "data": {
+        "value": 42
+      },
+      "id": "input_value"
+    },
+    {
+      "node": "builtin.logic.if_else",
+      "data": {
+        "condition": "$prev.value > 10",
+        "if_true": {
+          "label": "HIGH",
+          "value": "$prev.value"
+        },
+        "if_false": {
+          "label": "LOW",
+          "value": "$prev.value"
+        }
+      },
+      "id": "decision"
+    },
+    {
+      "node": "builtin.echo",
+      "data": {
+        "result": "Value $prev.label: $prev.value"
+      },
+      "id": "output"
+    }
+  ]
+}

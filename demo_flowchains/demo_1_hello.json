@@ -1,0 +1,14 @@
+{
+  "name": "demo_1_hello",
+  "description": "Basic echo flowchain — returns a greeting",
+  "flowchain": [
+    {
+      "node": "builtin.echo",
+      "data": {
+        "message": "Hello, Gnawbone v3!",
+        "from": "$env.USER"
+      },
+      "id": "greeting"
+    }
+  ]
+}
